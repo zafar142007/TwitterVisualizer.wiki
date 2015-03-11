@@ -9,3 +9,4 @@ Future tasks:
 5. Make android app.
 6. Have to fix JS errors.
 7. Have to add hashtag based filtering of tweets.
+8. Push logging to JS console.
