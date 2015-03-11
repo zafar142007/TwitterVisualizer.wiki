@@ -8,3 +8,4 @@ Future tasks:
 4. Make page responsive.
 5. Make android app.
 6. Have to fix JS errors.
+7. Have to add hashtag based filtering of tweets.
