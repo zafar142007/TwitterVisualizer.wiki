@@ -10,3 +10,4 @@ Future tasks:
 6. Have to fix JS errors.
 7. Have to add hashtag based filtering of tweets.
 8. Push logging to JS console.
+9. Deploy on heroku.
